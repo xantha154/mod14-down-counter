@@ -5,7 +5,7 @@ course project at Peter the Great St. Petersburg Polytechnic University.
 The Micro-Cap 12 schematic combines MOS transistor next-state logic
 with four instances of a reusable D flip-flop macro.
 
-![Complete Micro-Cap counter schematic](images/schematics.png)
+![Complete Micro-Cap counter schematic](images/schematics.PNG)
 
 ## Design
 
@@ -68,7 +68,7 @@ from `0000` to `1111`. The counter advances on the rising edge of
 the clock and skips `0100` and `1101`, as specified in the
 [expected state-transition table](docs/state-transition-table.md).
 
-![Clock and four counter outputs over one complete counting cycle](images/waveforms.png)
+![Clock and four counter outputs over one complete counting cycle](waveforms.PNG)
 
 - Initial output state (`Q4 Q3 Q2 Q1`): `0000`
 - Clock period: approximately 100 ns (10 MHz)
