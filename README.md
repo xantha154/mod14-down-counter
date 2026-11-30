@@ -5,7 +5,7 @@ course project at Peter the Great St. Petersburg Polytechnic University.
 The Micro-Cap 12 schematic combines MOS transistor next-state logic
 with four instances of a reusable D flip-flop macro.
 
-![Complete Micro-Cap counter schematic](images/schematic.png)
+![Complete Micro-Cap counter schematic](images/schematics.png)
 
 ## Design
 
