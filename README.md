@@ -51,16 +51,16 @@ For example, at `Q4 Q3 Q2 Q1 = 1111`, the expected next state is
 `1110`, so the `D1` test should produce a logic low.
 
 - [D1 test circuit](circuit/logic-blocks/D1.cir)
-- [D1](images/logic-blocks/D1.jpg) 
+![D1](images/logic-blocks/D1.PNG) 
 
 - [D2 test circuit](circuit/logic-blocks/D2.cir)
-- [D2](images/logic-blocks/D2.jpg) 
-- 
+![D2](images/logic-blocks/D2.PNG) 
+
 - [D3 test circuit](circuit/logic-blocks/D3.cir)
-- [D3](images/logic-blocks/D3.jpg) 
-- 
+![D3](images/logic-blocks/D3.PNG) 
+
 - [D4 test circuit](circuit/logic-blocks/D4.cir)
-- [D4](images/logic-blocks/D4.jpg)
+![D4](images/logic-blocks/D4.PNG)
 
 The standalone tests used basic Level 1 NMOS and PMOS models. The
 integrated transient simulation used the same base parameters with
